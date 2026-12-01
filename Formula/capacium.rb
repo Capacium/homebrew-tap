@@ -3,8 +3,8 @@ class Capacium < Formula
 
   desc "Capability Packaging System — package, distribute, and manage AI agent capabilities"
   homepage "https://github.com/Capacium/capacium"
-  url "https://github.com/Capacium/capacium/archive/refs/tags/v1.1.10.tar.gz"
-  sha256 "7030e637730af21877bd32aeeeff53bd752032c30cb517f657500efc3a0dcb1e"
+  url "https://github.com/Capacium/capacium/archive/refs/tags/v1.1.11.tar.gz"
+  sha256 "8289cf7c4aa0da91a511e0e95df64fe55e1f7d79c2176ba52b70736f2415569e"
   license "Apache-2.0"
 
   depends_on "python@3.12"
